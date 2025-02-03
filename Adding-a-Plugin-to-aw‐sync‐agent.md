@@ -37,10 +37,10 @@ Some plugins require additional configurations. If a plugin has a **configuratio
 Example for a plugin with  name `filters`:
 ```sh
 cd ./configs
-touch ./configs/aw-plugin-filters.yml
+touch ./configs/aw-plugin-filters.yaml
 ```
 
-Then, edit `aw-plugin-filters.yml` according to the plugin's requirements.
+Then, edit `aw-plugin-filters.yaml` according to the plugin's requirements.
 
 ## 4. Testing Configuration
 Before deploying the agent, verify that your configuration is correct:
