@@ -8,8 +8,7 @@ Plugins extend the functionality of the **aw-sync-suite Agent**, enhancing its c
 ## What You'll Find in This Wiki  
 This wiki provides comprehensive documentation on:  
 - [Available Plugins](https://github.com/phrp720/aw-sync-suite-plugins/wiki/%F0%9F%94%8C-Available-Plugins) – A list of plugins with usage guides.  
-- **Execution Guide** – How to run and manage plugins.  
-- **Configuration Options** – Customization settings for each plugin.  
+- **Configuration Options** – Customization settings and usage of each plugin.  
 - [Integration Instructions](https://github.com/phrp720/aw-sync-suite-plugins/wiki/%F0%9F%9B%A0%EF%B8%8F--How-to-Integrate-a-Plugin) – How to integrate plugins with the agent.  
 - [Plugin Development Guide](https://github.com/phrp720/aw-sync-suite-plugins/wiki/%F0%9F%93%9D-How-to-Create-a-Plugin) – Instructions for creating your own plugins.  
 
