@@ -4,6 +4,7 @@
 <ol>
 <li><strong>Create a new folder</strong> inside the <code inline="">plugins</code> directory.</li>
 <li><strong>Implement the Plugin interface</strong> within this folder.</li>
+<li><strong>Add the plugin to the manager.</strong></li>
 <li><strong>Define the plugin’s configuration</strong> for integration and execution.</li>
 </ol>
 <h2>🛠️ Plugin Interface</h2>
