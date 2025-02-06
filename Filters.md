@@ -1,4 +1,4 @@
-This guide explains the rules for configuring filters in the `aw-plugin-filters.yml` file, allowing you to filter data records based on key-value conditions and replace values as specified.
+This guide explains the rules for configuring filters in the `aw-plugin-filters.yaml` file, allowing you to filter data records based on key-value conditions and replace values as specified.
 
 ### Filter Overview
 
