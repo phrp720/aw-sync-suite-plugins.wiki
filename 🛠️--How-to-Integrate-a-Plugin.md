@@ -33,11 +33,11 @@ Some plugins require additional configurations. If a plugin has a configuration 
 Navigate to the `configs` directory and create the necessary file:
 ```sh
 cd ./configs
-touch aw-plugin-{filterName}.yaml
+touch aw-plugin-{pluginName}.yaml
 ```
 
 ### ✏️ B. Edit the Configuration File
-Modify `aw-plugin-{filterName}.yaml` as per the plugin’s requirements. Refer to the plugin’s documentation for specific configuration details.
+Modify `aw-plugin-{pluginName}.yaml` as per the plugin’s requirements. Refer to the plugin’s documentation for specific configuration details.
 
 ## 4️⃣ Testing Your Configuration
 Before running the agent, ensure your configuration is correctly set up by running:
